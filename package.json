@@ -1,0 +1,42 @@
+{
+  "name": "@intelligentdata/mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for the Intelligent Data API by apexanalytix — stdio proxy to the production MCP endpoint",
+  "type": "module",
+  "bin": {
+    "intelligentdata-mcp": "./build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "intelligent-data",
+    "apexanalytix",
+    "validation",
+    "enrichment"
+  ],
+  "author": "apexanalytix <support@apexanalytix.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apexanalytix/intelligentdata-mcp"
+  },
+  "homepage": "https://portal.smartvmapi.com",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
